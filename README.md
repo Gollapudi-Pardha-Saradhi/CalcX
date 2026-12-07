@@ -1,3 +1,5 @@
+![CalcX AI Scientific Calculator](assets/calcx-banner.png)
+
 # CalcX
 AI-powered scientific calculator built with Python, CustomTkinter, MySQL and Ollama.
 
