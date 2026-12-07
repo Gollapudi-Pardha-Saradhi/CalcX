@@ -1,3 +1,6 @@
+# CalcX
+AI-powered scientific calculator built with Python, CustomTkinter, MySQL and Ollama.
+
 # CalcX - AI-Powered Scientific Calculator
 
 A desktop scientific calculator built with **Python, CustomTkinter, MySQL and Ollama**.
