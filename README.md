@@ -422,12 +422,6 @@ Tests requiring MySQL are skipped automatically when the test database is unavai
 - Expression length, depth, node count, exponent and factorial limits help prevent excessive computation.
 - Calculation explanations use the selected calculation context; the calculator engine remains responsible for the actual result.
 
-## Resume Description
-
-**CalcX - AI-Powered Scientific Calculator** | Python, CustomTkinter, MySQL, Ollama, pytest
-
-Designed and developed a modular desktop scientific calculator featuring a secure AST-based expression engine, scientific functions, DEG/RAD support and step-by-step calculation traces. Implemented persistent MySQL calculation history, saved AI conversations, configurable application settings and an AI-powered mathematical assistant using a locally hosted Ollama model. Built a responsive dark/light interface with background-threaded AI requests and CSV history export. Developed an automated test suite covering calculator operations, parsing, AI integration and application configuration.
-
 ## Troubleshooting
 
 | Problem | Possible Solution |
@@ -439,9 +433,3 @@ Designed and developed a modular desktop scientific calculator featuring a secur
 | AI authentication/configuration error | Check the Ollama settings in `.env`. |
 | `No module named '_tkinter'` on Linux | Install the Python Tk package, for example `sudo apt install python3-tk`. |
 | Database tests are skipped | Check that MySQL is running and `TEST_DB_NAME` is configured correctly. |
-
-## License
-
-No license has been provided with this repository.
-
-The source code is publicly viewable on GitHub, but no permission is automatically granted to reuse, modify or distribute it. Contact the repository owner for permission.
